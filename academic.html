@@ -34,6 +34,77 @@
       <section class="paper">
     <div class="text"><h1><strong>Academic Projects</strong></h1></div>
      <article class="card">
+        <div class="text"><strong>Fall 2026</strong></div>
+        <div class="expansion-list">
+            <details class="expansion" open><summary>Madeline</summary>
+                <div class="stack">
+                    <img class="content-image" src="assets/projects/madeline.png" alt="Madeline Android app in Inference mode, with Start Writing, Start Tracking and Switch Camera buttons" style="max-height:350px">
+                    <div class="stack">
+                        <div class="stack">
+                            <div class="text"><h1><strong>Madeline</strong></h1></div>
+                            <div class="text">ECE 574 Advanced Software Technique in Engineering Application at UM-Dearborn</div>
+                            <div class="text">November 2026</div>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Built a native Android app in Kotlin that finds a raised fingertip in the camera preview, follows it, and reads the capital letters and digits it writes in the air.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Runs two models trained for the project on the phone, with no internet access: a YOLO26-based Finger Recognition Model and a ResNet-50-based Handwriting Recognition Model trained on EMNIST.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Added triggers the user defines, so that writing a text such as "C" or "MES" opens a chosen app, and Kalman filter-based smoothing of the fingertip trajectory.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Included a Data Collection mode that records finger videos and labeled gesture trajectories, and Local File Inference that runs either model on an image or a video of the phone.
+                            </li>
+                        </div>
+                        <a class="action" href="https://github.com/denizkarya1999/Madeline">Download Source Code</a>
+                    </div>
+                </div>
+            </details>
+            <details class="expansion" open><summary>Purrari</summary>
+                <div class="stack">
+                    <img class="content-image" src="assets/projects/purrari.png" alt="Purrari application icon: a smiling white cat on a blue background" style="max-height:350px">
+                    <div class="stack">
+                        <div class="stack">
+                            <div class="text"><h1><strong>Purrari</strong></h1></div>
+                            <div class="text">CIS 579 Introduction to Artificial Intelligence at UM-Dearborn</div>
+                            <div class="text">November 2026</div>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Built a desktop application with Python and Tkinter that runs a YOLO26m face-emotion detector on a webcam, images and videos, and names one of seven emotions for each face.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Evaluates the model on a labeled test set: overall and per-emotion accuracy with 95% confidence intervals, a confusion matrix, baselines and time per image.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Averages the scores of the main face over time to steady the live label, and measures the delay from camera to screen.
+                            </li>
+                        </div>
+                        <div class="text">
+                            <li>
+                                Covered box matching, the metrics and the confidence intervals with unit tests, including equality with the Ultralytics confusion matrix.
+                            </li>
+                        </div>
+                        <a class="action" href="https://github.com/denizkarya1999/Purrari">Download Source Code</a>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </article>
+     <article class="card">
         <div class="text"><strong>Winter 2024</strong></div>
         <div class="expansion-list">
             <details class="expansion" open><summary>Xumorous</summary>
