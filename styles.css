@@ -1980,4 +1980,10 @@ hr {
   h1 {
     font-size: clamp(2.15rem, 14vw, 3.6rem);
   }
+
+  /* A project title sits inside a narrow card on a phone, so it is smaller than the page title. */
+  .expansion h1 {
+    font-size: clamp(1.5rem, 8vw, 2.4rem);
+    overflow-wrap: anywhere;
+  }
 }
